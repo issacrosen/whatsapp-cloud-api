@@ -1,0 +1,17 @@
+{
+  "name": "whatsapp-cloud-api-skill",
+  "version": "1.0.0",
+  "description": "WhatsApp Cloud API agent skill for AI coding assistants. Based on official Meta documentation.",
+  "author": "Bello Sánchez",
+  "license": "MIT",
+  "keywords": [
+    "whatsapp",
+    "cloud-api",
+    "meta",
+    "agent-skills",
+    "skills-sh",
+    "ai",
+    "claude",
+    "cursor"
+  ]
+}
