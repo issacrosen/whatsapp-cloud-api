@@ -17,6 +17,7 @@ npx skills add https://github.com/bellopushon/whatsapp-cloud-api --skill whatsap
 | **Webhooks** | `references/WEBHOOKS.md` | Incoming messages, status updates, webhook verification |
 | **Templates** | `references/TEMPLATES.md` | Template categories, sending with variables, lifecycle |
 | **Conversations** | `references/CONVERSATIONS.md` | 24h window, pricing categories, service window |
+| **Coexistence** | `references/COEXISTENCE.md` | Business App + Cloud API on one number, onboarding, sync webhooks |
 | **Media** | `references/MEDIA.md` | Upload, download, supported formats, size limits |
 | **Interactive** | `references/INTERACTIVE.md` | Buttons, lists, products, flows |
 | **Phone Numbers** | `references/PHONE-NUMBERS.md` | E.164 format, phone number IDs, verification |

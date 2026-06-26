@@ -614,3 +614,4 @@ function routeByType(message: IncomingMessage): void {
 - [TEMPLATES.md](TEMPLATES.md) — Template message management
 - [ERROR-CODES.md](ERROR-CODES.md) — Error codes and retry strategies
 - [CONVERSATIONS.md](CONVERSATIONS.md) — Conversation windows and pricing
+- [COEXISTENCE.md](COEXISTENCE.md) — Business App + Cloud API webhooks (history, smb_app_state_sync, smb_message_echoes)

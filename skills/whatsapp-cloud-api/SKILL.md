@@ -26,6 +26,7 @@ Activate this skill when:
 - Handling phone number formatting (E.164)
 - Debugging WhatsApp API errors or status updates
 - Implementing message status tracking (sent, delivered, read)
+- Running a number on both the WhatsApp Business App and Cloud API (Coexistence)
 
 ## Quick Reference
 
@@ -118,6 +119,18 @@ For webhook verification, payload parsing, and all status types, see [references
 
 For full lifecycle, pricing, and category rules, see [references/CONVERSATIONS.md](references/CONVERSATIONS.md).
 
+## Coexistence
+
+Run one number on the **WhatsApp Business App and the Cloud API simultaneously** — the business keeps chatting from the app while you integrate via the API.
+
+- Onboard via a customized **Embedded Signup** flow (`featureType: "whatsapp_business_app_onboarding"`), not standard registration
+- Onboarding triggers a one-time sync of past messages (`history`, up to 180 days) and contacts (`smb_app_state_sync`)
+- Messages the business sends from the app are mirrored to your webhook via **`smb_message_echoes`**
+- App-sent messages are **FREE**; coexistence numbers are capped at **20 msg/sec**
+- Chat history is preserved; template messages and the 24h window still apply
+
+For onboarding, sync, status checks, and webhook payloads, see [references/COEXISTENCE.md](references/COEXISTENCE.md).
+
 ## Common Patterns
 
 ### Send a text message
@@ -181,6 +194,7 @@ For full error reference and retry strategies, see [references/ERROR-CODES.md](r
 - [Webhooks — Setup and payloads](references/WEBHOOKS.md)
 - [Templates — Management and sending](references/TEMPLATES.md)
 - [Conversations — Window lifecycle and pricing](references/CONVERSATIONS.md)
+- [Coexistence — Business App + Cloud API on one number](references/COEXISTENCE.md)
 - [Media — Upload, download, formats](references/MEDIA.md)
 - [Interactive — Buttons, lists, products](references/INTERACTIVE.md)
 - [Phone Numbers — E.164, IDs, verification](references/PHONE-NUMBERS.md)
